@@ -1,0 +1,67 @@
+/* ------------------------------------------------ */
+/* ESTILOS DE FONDO Y CONTENIDO ESPECÍFICOS DE FRUTAS */
+/* ------------------------------------------------ */
+
+body {
+    /* Fondo de Imagen: Debes tener una imagen de frutas guardada como 'fondo-frutas.jpg' */
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Z6rRLWXU9SybxAv89i1imelb4Ed1msdUdA&s'); 
+    background-size: cover; 
+    background-attachment: fixed; 
+    background-position: center center; 
+    
+    /* Filtro de Gris: Aplica un filtro de escala de grises */
+    filter: grayscale(100%); 
+    
+    font-family: Arial, sans-serif;
+    color: #333; 
+}
+
+/* Contenedores de contenido (para legibilidad) */
+header, section, footer {
+    background-color: rgba(255, 255, 255, 0.9); 
+    margin: 30px auto; 
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 900px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+/* Título principal (h1) y subtítulos (h2) en Verde */
+h1, h2 {
+    color: #28a745; /* Verde vibrante */
+    font-weight: bold;
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #28a745; 
+}
+
+/* Estilos de lista */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+ul li {
+    padding: 5px 0;
+    font-size: 1.1em;
+    border-left: 3px solid #28a745; 
+    padding-left: 10px;
+    margin-bottom: 5px;
+}
+
+/* Estilo para el pie de página y enlaces */
+footer {
+    text-align: center;
+    font-size: 0.9em;
+    color: #666;
+}
+
+footer a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,72 @@
+/* ------------------------------------------------ */
+/* ESTILOS GENERALES Y FONDO CON IMAGEN GRIS */
+/* ------------------------------------------------ */
+
+body {
+    /* 1. Fondo de Imagen: Debes tener una imagen de frutas guardada como 'fondo-frutas.jpg' */
+    background-image: url('	https://www.salud.mapfre.es/wp-content/uploads/2018/06/Tipos-de-vegetales.jpg'); 
+    background-size: cover; /* Asegura que la imagen cubra todo el fondo */
+    background-attachment: fixed; /* Mantiene la imagen fija al hacer scroll */
+    background-position: center center; /* Centra la imagen */
+    
+    /* 2. Filtro de Gris: Aplica un filtro de escala de grises (grayscale) a la imagen de fondo */
+    filter: grayscale(100%); 
+    
+    font-family: Arial, sans-serif;
+    color: #333; /* Color de texto base (gris oscuro) */
+}
+
+/* Contenedores para hacer el texto legible sobre el fondo (fondo blanco semi-transparente) */
+header, section, footer {
+    /* Usamos un fondo semi-transparente para que la imagen se vea, pero el texto sea legible */
+    background-color: rgba(255, 255, 255, 0.9); 
+    margin: 30px auto; /* Centra el contenido y añade espacio entre secciones */
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 900px; /* Limita el ancho del contenido */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* ------------------------------------------------ */
+/* ESTILOS DE TÍTULOS EN VERDE */
+/* ------------------------------------------------ */
+
+/* Título principal (h1) y subtítulos (h2) */
+h1, h2 {
+    color: #28a745; /* Verde vibrante y profesional */
+    font-weight: bold;
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #28a745; /* Línea verde debajo de los títulos */
+}
+
+/* Listas y párrafos */
+ul {
+    list-style-type: none; /* Quitar las viñetas predeterminadas */
+}
+
+ul li {
+    padding: 5px 0;
+    font-size: 1.1em;
+    border-left: 3px solid #28a745; /* Detalle de línea verde a la izquierda */
+    padding-left: 10px;
+    margin-bottom: 5px;
+}
+
+/* Estilo para el pie de página */
+footer {
+    text-align: center;
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* Estilo para el enlace "Regresar a Home" */
+footer a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
